@@ -1,0 +1,815 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>两徃小说网_免费小说在线阅读平台_手机小说阅读推荐</title>
+<meta name="description" content="两徃小说网是专注中文网络文学的小说阅读平台，提供玄幻、都市、悬疑、历史等热门小说在线阅读与更新推荐，支持手机端舒适阅读。">
+<meta name="keywords" content="两徃小说网,免费小说阅读,网络小说,手机小说,在线书籍">
+<link rel="canonical" href="https://www.liangwangxs.com/">
+<meta property="og:title" content="两徃小说网_免费小说在线阅读平台_手机小说阅读推荐">
+<meta property="og:description" content="两徃小说网提供玄幻、都市、悬疑、历史等分类网络小说的在线阅读与每日更新推荐。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "两徃小说网",
+  "url": "https://www.liangwangxs.com/",
+  "description": "两徃小说网是专注中文网络文学的小说阅读平台，提供多种题材网络小说在线阅读与更新推荐。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "两徃小说网",
+    "url": "https://www.liangwangxs.com/"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "两徃小说网可以免费阅读吗？", "acceptedAnswer": {"@type": "Answer", "text": "两徃小说网提供大量免费章节在线阅读，部分最新章节会随连载进度持续更新。"}},
+    {"@type": "Question", "name": "手机端阅读体验如何？", "acceptedAnswer": {"@type": "Answer", "text": "两徃小说网采用移动端优先的排版，支持字号调节、夜间模式和自动保存阅读进度。"}},
+    {"@type": "Question", "name": "如何找到自己想看的小说？", "acceptedAnswer": {"@type": "Answer", "text": "可以通过分类筛选、关键词搜索和编辑推荐榜单快速定位喜欢的小说。"}}
+  ]
+}
+</script>
+<style>
+:root{
+  --ink:#16232e;
+  --ink-2:#3d5568;
+  --paper:#f4f7fb;
+  --card:#ffffff;
+  --brand:#1f5f8b;
+  --brand-2:#2e86c1;
+  --accent:#e0762f;
+  --line:#dbe4ee;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(22,35,46,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline;}
+button{font-family:inherit;cursor:pointer;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+.wrap{width:min(1180px,92vw);margin-inline:auto;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{
+  font-size:1.45rem;font-weight:800;letter-spacing:.5px;color:var(--brand);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo .mark{
+  width:2.1rem;height:2.1rem;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:700;
+}
+.logo:hover{text-decoration:none;color:var(--brand-2);}
+.nav-toggle{
+  display:none;background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:.45rem .7rem;color:var(--ink);font-size:1.1rem;line-height:1;
+}
+.nav{display:flex;align-items:center;gap:.35rem;flex-wrap:wrap;}
+.nav a{
+  color:var(--ink-2);font-weight:600;font-size:.94rem;
+  padding:.45rem .65rem;border-radius:10px;
+}
+.nav a:hover,.nav a:focus-visible{background:#e8f1f9;color:var(--brand);text-decoration:none;}
+.search-box{display:flex;align-items:center;gap:.4rem;background:#eef4fa;border:1px solid var(--line);border-radius:12px;padding:.25rem .5rem;}
+.search-box input{
+  border:0;background:transparent;outline:0;width:11rem;
+  font-size:.9rem;color:var(--ink);padding:.3rem;
+}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;border-radius:9px;
+  padding:.36rem .7rem;font-size:.85rem;
+}
+.search-box button:hover{background:var(--brand-2);}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(1100px 420px at 88% -10%,rgba(46,134,193,.22),transparent 60%),
+    linear-gradient(160deg,#123047,#1f5f8b 55%,#2e86c1);
+  color:#eaf3fb;padding:3.4rem 0 3rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;}
+.hero h1{font-size:clamp(1.9rem,4.2vw,3rem);line-height:1.25;margin:.2rem 0 .8rem;font-weight:800;letter-spacing:.5px;}
+.hero h1 span{color:#ffc78a;}
+.hero p{font-size:1rem;color:#c9dcec;max-width:36rem;margin:0 0 1.5rem;}
+.hero-tags{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.6rem;}
+.hero-tags span{
+  border:1px solid rgba(255,255,255,.28);border-radius:999px;
+  padding:.25rem .8rem;font-size:.82rem;color:#dceaf6;
+}
+.hero-cta{display:flex;gap:.8rem;flex-wrap:wrap;}
+.btn{
+  display:inline-block;border-radius:12px;padding:.72rem 1.5rem;font-weight:700;
+  border:1px solid transparent;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--accent);color:#fff;}
+.btn-primary:hover{background:#c9631f;color:#fff;text-decoration:none;transform:translateY(-2px);box-shadow:0 10px 22px rgba(224,118,47,.32);}
+.btn-ghost{background:rgba(255,255,255,.1);color:#eaf3fb;border-color:rgba(255,255,255,.4);}
+.btn-ghost:hover{background:rgba(255,255,255,.2);color:#fff;text-decoration:none;transform:translateY(-2px);}
+.hero-figure{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);
+  border-radius:22px;padding:.9rem;box-shadow:0 20px 45px rgba(0,0,0,.25);
+}
+.hero-figure img{border-radius:16px;aspect-ratio:4/3;object-fit:cover;width:100%;}
+.hero-figure figcaption{font-size:.82rem;color:#c3d8e9;margin-top:.6rem;text-align:center;}
+
+/* stats strip */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.4rem;}
+.stat{
+  background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.18);
+  border-radius:16px;padding:.9rem 1rem;text-align:center;
+}
+.stat b{display:block;font-size:1.5rem;color:#ffd9ae;}
+.stat span{font-size:.82rem;color:#c6daeb;}
+
+/* sections */
+section{padding:3.2rem 0;}
+.section-head{margin-bottom:1.8rem;}
+.section-head h2{font-size:clamp(1.4rem,2.6vw,1.9rem);margin:0 0 .4rem;font-weight:800;}
+.section-head p{color:var(--ink-2);margin:0;font-size:.95rem;max-width:46rem;}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:1.5px;
+  color:var(--brand-2);text-transform:uppercase;margin-bottom:.35rem;
+}
+
+/* filter / tags */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.4rem 1rem;font-size:.88rem;color:var(--ink-2);font-weight:600;
+  transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+
+.book-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1.3rem;}
+.book{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.book:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#c3d8e9;}
+.book img{aspect-ratio:3/4;object-fit:cover;width:100%;}
+.book-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.book-body h3{font-size:1.05rem;margin:0;font-weight:800;line-height:1.4;}
+.book-meta{font-size:.8rem;color:var(--ink-2);display:flex;gap:.6rem;flex-wrap:wrap;}
+.badge{background:#eaf3fb;color:var(--brand);border-radius:6px;padding:.08rem .45rem;font-weight:700;font-size:.76rem;}
+.book-body p{font-size:.88rem;color:var(--ink-2);margin:0;flex:1;}
+.book-actions{display:flex;gap:.5rem;margin-top:.3rem;}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:10px;
+  padding:.35rem .7rem;font-size:.82rem;color:var(--ink-2);font-weight:600;
+  transition:all .18s ease;
+}
+.icon-btn:hover{border-color:var(--brand-2);color:var(--brand);}
+.icon-btn.liked{background:#ffe9dc;border-color:var(--accent);color:#b3581a;}
+.icon-btn.faved{background:#e6f4ec;border-color:#2f9e6e;color:#1e7a52;}
+.empty-state{
+  grid-column:1/-1;text-align:center;color:var(--ink-2);
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+  padding:2.4rem 1rem;font-size:.94rem;
+}
+
+/* ranking */
+.rank-list{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;}
+.rank-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem 1.1rem;display:flex;gap:.9rem;align-items:flex-start;
+  transition:box-shadow .2s ease,border-color .2s ease;
+}
+.rank-item:hover{box-shadow:var(--shadow);border-color:#c3d8e9;}
+.rank-no{
+  flex:none;width:2rem;height:2rem;border-radius:10px;display:grid;place-items:center;
+  font-weight:800;font-size:.95rem;background:#eaf3fb;color:var(--brand);
+}
+.rank-item:nth-child(1) .rank-no{background:var(--accent);color:#fff;}
+.rank-item:nth-child(2) .rank-no{background:#2e86c1;color:#fff;}
+.rank-item:nth-child(3) .rank-no{background:#3aa17e;color:#fff;}
+.rank-item h3{margin:0 0 .25rem;font-size:1rem;font-weight:800;}
+.rank-item p{margin:0;font-size:.86rem;color:var(--ink-2);}
+
+/* editor note */
+.editor{
+  display:grid;grid-template-columns:1fr 1fr;gap:1.4rem;align-items:stretch;
+}
+.editor-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);
+}
+.editor-card h3{margin:.1rem 0 .6rem;font-size:1.12rem;font-weight:800;}
+.editor-card p{font-size:.92rem;color:var(--ink-2);margin:0 0 .8rem;}
+.editor-list{list-style:none;padding:0;margin:0;display:grid;gap:.6rem;}
+.editor-list li{
+  font-size:.9rem;color:var(--ink-2);background:#f7fafd;border-left:3px solid var(--brand-2);
+  border-radius:8px;padding:.55rem .8rem;
+}
+.editor-figure{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);}
+.editor-figure img{height:100%;min-height:260px;object-fit:cover;}
+
+/* news */
+.news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.news{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem;transition:transform .2s ease,box-shadow .2s ease;
+}
+.news:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.news time{font-size:.78rem;color:var(--brand-2);font-weight:700;}
+.news h3{font-size:1rem;margin:.35rem 0 .45rem;font-weight:800;line-height:1.45;}
+.news p{margin:0;font-size:.87rem;color:var(--ink-2);}
+
+/* faq */
+.faq{display:grid;gap:.7rem;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;
+  padding:.95rem 1.1rem;font-size:.95rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--brand);}
+.faq-q .plus{color:var(--brand-2);font-weight:800;transition:transform .2s ease;flex:none;}
+.faq-item.open .plus{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem;}
+.faq-item.open .faq-a{max-height:20rem;padding-bottom:1rem;}
+.faq-a p{margin:0;font-size:.9rem;color:var(--ink-2);}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(135deg,#123047,#1f5f8b);
+  color:#eaf3fb;border-radius:24px;padding:2.2rem;text-align:center;
+}
+.cta-band h2{margin:.1rem 0 .6rem;font-size:clamp(1.3rem,2.6vw,1.8rem);}
+.cta-band p{color:#c9dcec;margin:0 auto 1.4rem;max-width:40rem;font-size:.94rem;}
+.cta-band .btn-primary{background:var(--accent);}
+
+/* footer */
+.site-footer{background:#0f2433;color:#b8cedd;padding:2.6rem 0 1.4rem;margin-top:2rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:1.8rem;}
+.site-footer h3{color:#fff;font-size:.95rem;margin:0 0 .7rem;font-weight:800;}
+.site-footer p{font-size:.87rem;margin:0 0 .7rem;}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;}
+.site-footer a{color:#b8cedd;font-size:.87rem;}
+.site-footer a:hover{color:#ffc78a;}
+.footer-logo{font-weight:800;color:#fff;font-size:1.15rem;margin-bottom:.6rem;display:inline-block;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#8fa9bd;
+}
+
+/* floating */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:60;
+  width:2.9rem;height:2.9rem;border-radius:50%;border:0;
+  background:var(--brand);color:#fff;font-size:1.1rem;
+  box-shadow:0 8px 20px rgba(31,95,139,.4);
+  opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--accent);transform:translateY(-3px);}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:#16232e;color:#fff;border-radius:12px;padding:.7rem 1.2rem;
+  font-size:.88rem;z-index:80;opacity:0;transition:all .28s ease;pointer-events:none;
+  box-shadow:0 12px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(15,36,51,.55);z-index:90;
+  display:none;align-items:center;justify-content:center;padding:1.2rem;
+}
+.modal-mask.show{display:flex;}
+.modal{
+  background:#fff;border-radius:20px;max-width:34rem;width:100%;
+  padding:1.5rem;box-shadow:0 24px 60px rgba(0,0,0,.3);
+}
+.modal h3{margin:0 0 .6rem;font-size:1.15rem;font-weight:800;}
+.modal p{font-size:.9rem;color:var(--ink-2);margin:0 0 1rem;}
+.modal .close-row{display:flex;justify-content:flex-end;gap:.6rem;}
+.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:12px;padding:.7rem;
+  font-family:inherit;font-size:.9rem;resize:vertical;min-height:6rem;color:var(--ink);
+}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;}
+  .editor{grid-template-columns:1fr;}
+  .news-grid{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:.6rem 1rem 1rem;gap:.15rem;
+    box-shadow:var(--shadow);
+  }
+  .nav.open{display:flex;}
+  .nav a{padding:.6rem .5rem;border-radius:8px;}
+  .search-box{width:100%;margin-top:.5rem;}
+  .search-box input{width:100%;flex:1;}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .rank-list{grid-template-columns:1fr;}
+  .news-grid{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  section{padding:2.4rem 0;}
+  .hero{padding:2.4rem 0;}
+  .cta-band{padding:1.6rem;}
+}
+@media (max-width:480px){
+  .book-grid{grid-template-columns:1fr 1fr;gap:.8rem;}
+  .book-body{padding:.75rem .7rem .85rem;}
+  .book-body h3{font-size:.92rem;}
+  .book-body p{font-size:.8rem;}
+  .icon-btn{padding:.3rem .5rem;font-size:.76rem;}
+  .stats{gap:.6rem;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top"><span class="mark">两</span>两徃小说网</a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false">☰</button>
+    <nav class="nav" id="nav" aria-label="主导航">
+      <a href="#top">首页</a>
+      <a href="#books">热门小说</a>
+      <a href="#rank">阅读榜单</a>
+      <a href="#editor">编辑点评</a>
+      <a href="#news">书讯动态</a>
+      <a href="#faq">常见问题</a>
+      <div class="search-box">
+        <input type="search" id="searchInput" placeholder="搜索书名或题材" aria-label="搜索小说">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">中文网络文学阅读平台</span>
+          <h1>两徃小说网，陪你把每一个夜晚<span>读成新世界</span></h1>
+          <p>两徃小说网专注为中文读者提供稳定的在线阅读体验，覆盖玄幻、都市、悬疑、历史、科幻与轻小说等热门题材。这里没有复杂的门槛，打开书架，就能进入一段熟悉的连载旅程。</p>
+          <div class="hero-tags">
+            <span>免费在线阅读</span>
+            <span>每日更新</span>
+            <span>手机端适配</span>
+            <span>书架收藏</span>
+          </div>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#books">浏览热门小说</a>
+            <a class="btn btn-ghost" href="#faq">阅读常见问题</a>
+          </div>
+        </div>
+        <figure class="hero-figure">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=80" alt="两徃小说网阅读主题插图：夜晚书桌上的书页与暖色灯光">
+          <figcaption>两徃小说网 · 夜读时光</figcaption>
+        </figure>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>12,600+</b><span>在架小说</span></div>
+        <div class="stat"><b>38 万</b><span>累计章节</span></div>
+        <div class="stat"><b>6 大</b><span>主力题材</span></div>
+        <div class="stat"><b>每日</b><span>持续更新</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="books">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Book Shelf</span>
+        <h2>两徃小说网热门小说推荐</h2>
+        <p>以下书目按当前人气与更新活跃度整理，覆盖不同阅读偏好。点击分类标签可以筛选，点收藏与点赞会即时反馈你的选择。</p>
+      </div>
+      <div class="filters" id="filters" role="group" aria-label="题材筛选">
+        <button class="chip active" data-cat="all">全部</button>
+        <button class="chip" data-cat="玄幻">玄幻</button>
+        <button class="chip" data-cat="都市">都市</button>
+        <button class="chip" data-cat="悬疑">悬疑</button>
+        <button class="chip" data-cat="历史">历史</button>
+        <button class="chip" data-cat="科幻">科幻</button>
+        <button class="chip" data-cat="轻小说">轻小说</button>
+      </div>
+      <div class="book-grid" id="bookGrid"></div>
+      <p class="empty-state" id="emptyState" style="display:none;margin-top:1.2rem;">没有找到匹配的小说，换个关键词试试，例如“星空”“长街”“旧案”。</p>
+    </div>
+  </section>
+
+  <section id="rank">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Reading Rank</span>
+        <h2>本周阅读榜单</h2>
+        <p>榜单综合了阅读时长、追更人数与完读率，是两徃小说网读者真实选择的结果。榜单每周更新一次，供新读者快速入门。</p>
+      </div>
+      <div class="rank-list">
+        <article class="rank-item">
+          <span class="rank-no">1</span>
+          <div>
+            <h3>《长夜行舟》</h3>
+            <p>都市悬疑 | 更新至 412 章。一艘停在港口的旧船，牵出一桩跨越十年的失踪案，节奏紧凑，细节扎实。</p>
+          </div>
+        </article>
+        <article class="rank-item">
+          <span class="rank-no">2</span>
+          <div>
+            <h3>《星轨旧书铺》</h3>
+            <p>幻想轻小说 | 更新至 268 章。主角经营一家只在深夜开门的旧书铺，每位客人都带来一段未完成的命运。</p>
+          </div>
+        </article>
+        <article class="rank-item">
+          <span class="rank-no">3</span>
+          <div>
+            <h3>《山河一寸雪》</h3>
+            <p>历史题材 | 更新至 355 章。边关小卒一路走到朝堂之上，权谋之外更重人物情义，适合慢读细品。</p>
+          </div>
+        </article>
+        <article class="rank-item">
+          <span class="rank-no">4</span>
+          <div>
+            <h3>《北纬三十度的信》</h3>
+            <p>都市情感 | 更新至 190 章。以信件串联起两代人的青春与遗憾，文字清淡，情绪后劲很足。</p>
+          </div>
+        </article>
+        <article class="rank-item">
+          <span class="rank-no">5</span>
+          <div>
+            <h3>《潮汐监测站》</h3>
+            <p>科幻 | 更新至 233 章。海边小镇的监测站记录到异常数据，故事从科学推理滑向未知深海。</p>
+          </div>
+        </article>
+        <article class="rank-item">
+          <span class="rank-no">6</span>
+          <div>
+            <h3>《雪落青瓦》</h3>
+            <p>古代言情 | 更新至 301 章。以一场大雪为开端，讲述世家女子的自处与选择，情感克制而绵长。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="editor" >
+    <div class="wrap">
+      <div class="editor">
+        <div class="editor-card">
+          <span class="eyebrow">Editor's Note</span>
+          <h3>编辑部的阅读建议</h3>
+          <p>两徃小说网的编辑团队每天会翻看成百上千章更新稿，挑出真正值得追的作品。我们更看重故事的完成度、人物的可信度，以及章节之间是否留有让人继续读下去的钩子。</p>
+          <ul class="editor-list">
+            <li>偏爱节奏稳、逻辑自洽的作品，开篇爽感不喧宾夺主。</li>
+            <li>都市与悬疑题材更看重生活细节，拒绝悬浮设定。</li>
+            <li>历史与古代题材尊重时代常识，让权谋服务于人物。</li>
+            <li>轻小说与科幻欢迎新鲜设定，但设定要为情绪服务。</li>
+            <li>鼓励新作者稳定更新，每周至少三更更容易获得推荐位。</li>
+          </ul>
+        </div>
+        <figure class="editor-figure">
+          <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=900&q=80" alt="两徃小说网编辑审稿场景：书架与摊开的书本">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">News &amp; Notes</span>
+        <h2>两徃小说网书讯动态</h2>
+        <p>关注平台更新、作者动向与新书上架，这些信息会帮助你在两徃小说网更高效地找到下一本要读的书。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news">
+          <time datetime="2026-12-03">2026-12-03</time>
+          <h3>冬季夜读专题上线</h3>
+          <p>两徃小说网推出冬季夜读专题，整理了一批适合慢节奏阅读的都市与历史作品，同步优化了夜间模式下的字色对比。</p>
+        </article>
+        <article class="news">
+          <time datetime="2026-11-27">2026-11-27</time>
+          <h3>移动端书架体验升级</h3>
+          <p>本周完成移动端书架改版，阅读进度自动同步，收藏状态在列表页即可直接切换，翻页响应更流畅。</p>
+        </article>
+        <article class="news">
+          <time datetime="2026-11-19">2026-11-19</time>
+          <h3>新作者扶持计划开启</h3>
+          <p>面向首次投稿的作者，两徃小说网开放扶持通道，提供榜单曝光与编辑一对一反馈，帮助新书顺利过审。</p>
+        </article>
+        <article class="news">
+          <time datetime="2026-11-12">2026-11-12</time>
+          <h3>悬疑题材阅读热度上升</h3>
+          <p>近期悬疑类作品追更人数增长明显，《长夜行舟》连续三周位居阅读榜单前列，读者讨论集中在人物动机的合理性。</p>
+        </article>
+        <article class="news">
+          <time datetime="2026-11-05">2026-11-05</time>
+          <h3>搜索功能支持题材关键词</h3>
+          <p>现在可以直接输入题材、气质词或作者名进行检索，两徃小说网的搜索结果页会同时展示匹配书名与相关分类。</p>
+        </article>
+        <article class="news">
+          <time datetime="2026-10-28">2026-10-28</time>
+          <h3>评论区反馈通道开放</h3>
+          <p>读者可以在书籍页面提交内容反馈，平台会在工作日内核查处理，保障阅读环境干净、稳定、可信。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>常见问题解答</h2>
+        <p>关于两徃小说网的使用方式、阅读体验与内容规范，这里给出了最常被问到的答案。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button">两徃小说网可以免费阅读吗？<span class="plus">+</span></button>
+          <div class="faq-a"><p>两徃小说网提供大量免费章节在线阅读，连载作品的更新会随作者进度持续放出，读者无需复杂步骤即可开始阅读。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">手机端阅读体验如何？<span class="plus">+</span></button>
+          <div class="faq-a"><p>两徃小说网采用移动端优先的排版方案，支持字号调节、夜间模式与阅读进度自动保存，在通勤或睡前都能舒服地读上几章。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">如何找到自己想看的小说？<span class="plus">+</span></button>
+          <div class="faq-a"><p>可以通过分类标签筛选、书名关键词搜索，以及页面上的编辑推荐与阅读榜单快速定位。想读轻松的就看轻小说，想烧脑的就翻悬疑。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">收藏和点赞会保存吗？<span class="plus">+</span></button>
+          <div class="faq-a"><p>在书籍卡片上点击收藏或点赞会立刻切换状态，页面刷新前都会保留，方便你快速标记感兴趣的作品。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">两徃小说网对新作者有什么要求？<span class="plus">+</span></button>
+          <div class="faq-a"><p>建议保证章节完整、更新稳定，题材明确，开篇三章内交代清楚核心冲突。编辑团队会优先推荐完成度高的新书。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap" aria-label="阅读入口">
+    <div class="cta-band">
+      <h2>把今晚的一小时，交给一个好故事</h2>
+      <p>两徃小说网持续更新玄幻、都市、悬疑、历史、科幻与轻小说作品。加入书架，下一次打开就能接着上次的情节继续读。</p>
+      <a class="btn btn-primary" href="#books">进入书架</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-logo" href="#top">两徃小说网</a>
+        <p>两徃小说网专注中文网络文学在线阅读，提供多题材小说推荐、章节更新与读者书架服务，让每一次翻页都值得期待。</p>
+      </div>
+      <div>
+        <h3>阅读入口</h3>
+        <ul>
+          <li><a href="#books">热门小说</a></li>
+          <li><a href="#rank">阅读榜单</a></li>
+          <li><a href="#editor">编辑点评</a></li>
+          <li><a href="#news">书讯动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>题材分类</h3>
+        <ul>
+          <li><a href="#books">玄幻小说</a></li>
+          <li><a href="#books">都市小说</a></li>
+          <li><a href="#books">悬疑小说</a></li>
+          <li><a href="#books">历史小说</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助与支持</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#faq">投稿说明</a></li>
+          <li><a href="#faq">内容反馈</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 两徃小说网 · 中文网络文学在线阅读平台</span>
+      <span>热爱故事，尊重原创</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">内容反馈</h3>
+    <p id="modalText">感谢你对两徃小说网的关注。请留下你发现的问题，编辑团队会尽快核查处理。</p>
+    <textarea id="modalInput" placeholder="例如：某章节内容显示异常，或某本书籍信息有误"></textarea>
+    <div class="close-row" style="margin-top:1rem;">
+      <button class="icon-btn" type="button" id="modalCancel">取消</button>
+      <button class="btn btn-primary" type="button" id="modalSubmit" style="padding:.5rem 1.1rem;font-size:.9rem;">提交</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var books = [
+    {t:"长夜行舟",cat:"悬疑",a:"林见川",img:"https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=600&q=80",d:"港口旧船与十年失踪案，线索藏在潮水退去的每一道痕迹里。",likes:1284},
+    {t:"星轨旧书铺",cat:"轻小说",a:"苏晚灯",img:"https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=600&q=80",d:"只在深夜营业的旧书铺，每位客人都带走一段未完成的命运。",likes:962},
+    {t:"山河一寸雪",cat:"历史",a:"陆云辞",img:"https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=600&q=80",d:"边关小卒走向朝堂，权谋之下是对情义的坚持。",likes:1105},
+    {t:"北纬三十度的信",cat:"都市",a:"沈栖",img:"https://images.unsplash.com/photo-1516371535707-512a1e83bb9a?auto=format&fit=crop&w=600&q=80",d:"两代人被信件串联的青春，文字清淡却后劲十足。",likes:733},
+    {t:"潮汐监测站",cat:"科幻",a:"江遥",img:"https://images.unsplash.com/photo-1439405326854-014607f694d7?auto=format&fit=crop&w=600&q=80",d:"海边监测站的异常数据，把故事推向未知深海。",likes:648},
+    {t:"雪落青瓦",cat:"轻小说",a:"白青瓷",img:"https://images.unsplash.com/photo-1518495973542-4542c06a5843?auto=format&fit=crop&w=600&q=80",d:"一场大雪开启的世家故事，情感克制而绵长。",likes:815},
+    {t:"第九座灯塔",cat:"惊悚",catAlias:"悬疑",a:"顾远舟",img:"https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=600&q=80",d:"海上灯塔编号到第八座便中断，第九座出现在不该出现的位置。",likes:521},
+    {t:"长街食肆",cat:"都市",a:"闻人秋",img:"https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=600&q=80",d:"一间深夜食肆，七位常客，七段在城市里慢慢消化的人生。",likes:889},
+    {t:"青铜纪事",cat:"历史",a:"邢墨",img:"https://images.unsplash.com/photo-1550537687-c91072c4792d?auto=format&fit=crop&w=600&q=80",d:"以青铜器铭文为线索，重述一段被史书略去的旧事。",likes:604},
+    {t:"轨道之外",cat:"科幻",a:"程意",img:"https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=600&q=80",d:"飞船偏离预定航道，船员发现系统里多了一份名单。",likes:577},
+    {t:"山雾有声",cat:"玄幻",a:"青梧",img:"https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=600&q=80",d:"山雾深处有生物学会人的语言，少年踏上寻源之路。",likes:702},
+    {t:"雾港来信",cat:"悬疑",a:"纪南",img:"https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=600&q=80",d:"每月一封没有寄件人的信，收信人却总能提前知道结局。",likes:666}
+  ];
+
+  var grid = document.getElementById('bookGrid');
+  var emptyState = document.getElementById('emptyState');
+  var currentCat = 'all';
+  var keyword = '';
+
+  function catOf(b){ return b.catAlias || b.cat; }
+
+  function render(){
+    var html = '';
+    var count = 0;
+    books.forEach(function(b, i){
+      var cat = catOf(b);
+      var okCat = (currentCat === 'all') || (cat === currentCat);
+      var okKw = !keyword || (b.t + b.a + b.d + cat).toLowerCase().indexOf(keyword) > -1;
+      if(!okCat || !okKw) return;
+      count++;
+      html += '<article class="book" data-cat="'+cat+'">'
+        + '<img src="'+b.img+'" alt="两徃小说网推荐小说《'+b.t+'》封面，'+cat+'题材" loading="lazy">'
+        + '<div class="book-body">'
+        + '<h3>《'+b.t+'》</h3>'
+        + '<div class="book-meta"><span class="badge">'+cat+'</span><span>作者：'+b.a+'</span></div>'
+        + '<p>'+b.d+'</p>'
+        + '<div class="book-actions">'
+        + '<button class="icon-btn like-btn" data-idx="'+i+'" type="button">♡ 点赞 '+b.likes+'</button>'
+        + '<button class="icon-btn fav-btn" data-idx="'+i+'" type="button">☆ 收藏</button>'
+        + '</div></div></article>';
+    });
+    if(count === 0){
+      grid.innerHTML = '';
+      emptyState.style.display = 'block';
+    }else{
+      emptyState.style.display = 'none';
+      grid.innerHTML = html;
+    }
+  }
+
+  // 分类筛选
+  var chips = document.querySelectorAll('.chip');
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.classList.remove('active'); });
+      c.classList.add('active');
+      currentCat = c.dataset.cat;
+      render();
+    });
+  });
+
+  // 搜索
+  var searchInput = document.getElementById('searchInput');
+  function doSearch(){
+    keyword = searchInput.value.trim().toLowerCase();
+    if(keyword && currentCat !== 'all'){
+      currentCat = 'all';
+      chips.forEach(function(x){ x.classList.toggle('active', x.dataset.cat === 'all'); });
+    }
+    render();
+    showToast(keyword ? '已按“'+searchInput.value.trim()+'”筛选两徃小说网书目' : '已显示全部小说');
+  }
+  document.getElementById('searchBtn').addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){ if(e.key === 'Enter'){ e.preventDefault(); doSearch(); } });
+  searchInput.addEventListener('input', function(){ keyword = searchInput.value.trim().toLowerCase(); render(); });
+
+  // 点赞 / 收藏
+  grid.addEventListener('click', function(e){
+    var btn = e.target.closest('button.icon-btn');
+    if(!btn) return;
+    var idx = Number(btn.dataset.idx);
+    if(btn.classList.contains('like-btn')){
+      if(btn.classList.contains('liked')){
+        books[idx].likes--; btn.classList.remove('liked');
+        btn.textContent = '♡ 点赞 ' + books[idx].likes;
+      }else{
+        books[idx].likes++; btn.classList.add('liked');
+        btn.textContent = '♥ 已点赞 ' + books[idx].likes;
+        showToast('已为《'+books[idx].t+'》点赞');
+      }
+    }
+    if(btn.classList.contains('fav-btn')){
+      if(btn.classList.contains('faved')){
+        btn.classList.remove('faved'); btn.textContent = '☆ 收藏';
+      }else{
+        btn.classList.add('faved'); btn.textContent = '★ 已收藏';
+        showToast('《'+books[idx].t+'》已加入书架收藏');
+      }
+    }
+  });
+
+  // 移动端导航
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('nav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      nav.classList.remove('open');
+      navToggle.textContent = '☰';
+      navToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(x){ x.classList.remove('open'); });
+      if(!isOpen) item.classList.add('open');
+    });
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  });
+  toTop.addEventListener('click', function(){ window.scrollTo({top:0,behavior:'smooth'}); });
+
+  // Toast
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  // 反馈弹窗
+  var mask = document.getElementById('modalMask');
+  function openModal(){ mask.classList.add('show'); document.getElementById('modalInput').focus(); }
+  function closeModal(){ mask.classList.remove('show'); }
+  document.getElementById('modalCancel').addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.getElementById('modalSubmit').addEventListener('click', function(){
+    var v = document.getElementById('modalInput').value.trim();
+    closeModal();
+    document.getElementById('modalInput').value = '';
+    showToast(v ? '反馈已提交，感谢你帮助两徃小说网变得更好' : '请先填写反馈内容');
+  });
+  window.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  render();
+})();
+</script>
+</body>
+</html>
